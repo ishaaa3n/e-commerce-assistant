@@ -1,0 +1,81 @@
+.gitignore
+  s_fbf0f26b383a2e::t_8891e00962278f 12-15,18-27,30-33,38,41-43,46,53-56,59
+tests/test_support.py
+  s_fbf0f26b383a2e::t_509432bc888671 1-149
+README.md
+  s_fbf0f26b383a2e::t_509432bc888671 75,81,84
+tests/test_api.py
+  s_fbf0f26b383a2e::t_509432bc888671 1-134
+tests/__init__.py
+  s_fbf0f26b383a2e::t_509432bc888671 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "autter_version": "2.0.0",
+  "base_commit_sha": "57b1fb56552363c13c53448294d0883ef69dd073",
+  "branch": "main",
+  "prompts": {
+    "s_fbf0f26b383a2e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2849f-3919-7f32-9305-097cf6119406",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ishan <ishandesale2004@gmail.com>",
+      "messages_url": "cas:5ea43ce42c0d2a07ca61e996581ffab67f7a0d2e64e59eaa4b7bc96c88042a4e",
+      "total_additions": 315,
+      "total_deletions": 3,
+      "accepted_lines": 315,
+      "overriden_lines": 0
+    }
+  },
+  "sessions": {
+    "s_fbf0f26b383a2e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2849f-3919-7f32-9305-097cf6119406",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ishan <ishandesale2004@gmail.com>",
+      "messages_url": "cas:5ea43ce42c0d2a07ca61e996581ffab67f7a0d2e64e59eaa4b7bc96c88042a4e",
+      "stats": {
+        "total_additions": 315,
+        "total_deletions": 3,
+        "accepted_lines": 315,
+        "overriden_lines": 0,
+        "files": {
+          ".gitignore": {
+            "total_additions": 28,
+            "total_deletions": 0,
+            "accepted_lines": 28,
+            "overriden_lines": 0
+          },
+          "README.md": {
+            "total_additions": 3,
+            "total_deletions": 3,
+            "accepted_lines": 3,
+            "overriden_lines": 0
+          },
+          "tests/__init__.py": {
+            "total_additions": 1,
+            "total_deletions": 0,
+            "accepted_lines": 1,
+            "overriden_lines": 0
+          },
+          "tests/test_api.py": {
+            "total_additions": 134,
+            "total_deletions": 0,
+            "accepted_lines": 134,
+            "overriden_lines": 0
+          },
+          "tests/test_support.py": {
+            "total_additions": 149,
+            "total_deletions": 0,
+            "accepted_lines": 149,
+            "overriden_lines": 0
+          }
+        }
+      }
+    }
+  }
+}
