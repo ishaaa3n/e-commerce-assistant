@@ -9,23 +9,51 @@ __pycache__/
 .pytest_cache/
 .venv/
 venv/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
 .deepeval/
+
+# Local downloads and model caches
+.cache/
+.huggingface/
+hf_cache/
+
+# Python build and packaging output
+/build/
+/dist/
+*.egg-info/
 
 # Generated policy index, conversations and demo requests
 *.sqlite*
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
 
 # Local logs and test output. README images live in screenshots/.
 requirements.old
 *.log
+*.log.*
 test-results/
 .coverage
+.coverage.*
+coverage.xml
+junit.xml
 htmlcov/
 playwright-report/
+blob-report/
 
 # Local tooling
 node_modules/
 codex.md
 .vscode/
 .idea/
+.ipynb_checkpoints/
+*.swp
+*.tmp
+*~
 .DS_Store
 Thumbs.db
+Desktop.ini

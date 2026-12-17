@@ -5,7 +5,7 @@ from fastapi.testclient import TestClient
 
 import app
 from agent import chat
-from test_agent import scripted
+from .test_agent import scripted
 
 
 def test_chat(tmp_path, monkeypatch):
@@ -101,18 +101,21 @@ def test_no_automatic_choice(send):
     assert reply["actions"] == ["refund", "replacement"]
 
 
-def test_late_damage_conflict_blocks_processing(send):
-    first = send("I want to return ORD-1003, they don't fit.")
-    assert not any(r.get("request") for r in first["results"])
-    late = send("They arrived damaged, I only noticed now.")
-    decision = late["results"][0]
-    assert decision["status"] == "Human review"
-    assert decision["request"]["status"] == "pending review"
-    assert decision["request"]["action"] == "human review"
-    assert {"D1", "R1", "H1"} <= {p["code"] for p in decision["refs"]}
-    assert all(word in late["answer"] for word in ("14 days", "7-day", "D1", "R1", "H1"))
-    assert not late.get("actions")
-    assert send("Just refund me")["results"][0]["request"] == decision["request"]
+def test_expired_order_cannot_start_processing_or_review(send):
+    for message in (
+        "I want to return ORD-1003, they don't fit.",
+        "They arrived damaged, I only noticed now.",
+        "Just refund me",
+        "Start replacement",
+    ):
+        reply = send(message)
+        decision = reply["results"][0]
+        assert decision["status"] == "Not eligible"
+        assert decision["reason"] == "expired"
+        assert decision["refs"][0]["code"] == "R1"
+        assert "14 days" in reply["answer"] and "7-day" in reply["answer"]
+        assert not reply.get("actions") and not reply["ask"]
+        assert "request" not in decision
 
 
 def test_seventh_day_damage_still_processes(send):

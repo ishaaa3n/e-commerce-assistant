@@ -72,16 +72,16 @@ To update the sample, edit the relevant section in `make_handbook.py`, run `pyth
 
 ## Verification
 
-After ingestion, run `python -m pytest -q`. Tests cover PDF extraction, semantic top-three retrieval, a temporary PDF change from seven to ten days, stale-index rejection, policy conflicts, clarification, corrections, multiple items, validation and conversation isolation.
+After ingestion, run `python -m pytest -q tests` from the project root. Tests cover PDF extraction, semantic top-three retrieval, a temporary PDF change from seven to ten days, stale-index rejection, policy conflicts, clarification, corrections, multiple items, validation and conversation isolation.
 
 Unit tests simulate Groq calls and need no key. The optional browser check uses live Groq requests and consumes API quota. Keep the server running, install Google Chrome and run in a second activated terminal:
 
 ```powershell
 python -m pip install playwright
-python browser_check.py
+python tests/browser_check.py
 ```
 
-The check covers the expired-order cutoff, three sample chats, the PDF page link, refresh and mobile layout. It saves generated screenshots in `test-results/`. The images shown above live in `screenshots/`.
+The check covers the expired-order cutoff, three sample chats, the PDF page link, refresh and mobile layout. Run `python tests/browser_check.py --deadline-only` to check just the cutoff. It saves generated screenshots in `test-results/`. The images shown above live in `screenshots/`.
 
 ## Assumptions and limits
 

@@ -59,9 +59,10 @@ def test_decisions():
     assert result(used=True) == "Not eligible"
     assert result(personal=True) == "Not eligible"
     assert result(personal=True, damaged=True) == "Replacement only"
-    assert result(damaged=True, age=12) == "Human review"
+    assert result(damaged=True, age=12) == "Not eligible"
     assert result(damaged=True, age=7) == "Refund or replacement"
-    assert result(damaged=True, age=8) == "Human review"
+    assert result(damaged=True, age=8) == "Not eligible"
+    assert result(damaged=True, personal=True, age=8) == "Not eligible"
     assert result(missing=True) == "Human review"
     assert evaluate({"damaged": True}, docs)["ask"] == "order"
     assert evaluate({}, [])["status"] == "Human review"
@@ -131,8 +132,9 @@ def test_customer_delivery_age_is_separate_from_order_age():
     respond(state, "I received it seven days ago. It is unused and undamaged.")
     result = respond(state, "1003")["results"][0]
     assert state["reported_age"] == 7 and state["items"]["Shoes"]["age"] == 14
-    assert result["status"] == "Human review"
-    assert "14 days" in result["message"] and "7 days" in result["message"]
+    assert result["status"] == "Not eligible"
+    assert result["reason"] == "expired"
+    assert "14 days" in result["message"] and "7-day" in result["message"]
     assert respond(state, "Actually it was delivered 14 days ago")["results"][0]["status"] == "Not eligible"
     respond(state, "ORD-1004")
     assert "reported_age" not in state
