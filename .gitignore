@@ -1,0 +1,31 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.deepeval/
+
+# Generated policy index, conversations and demo requests
+*.sqlite*
+
+# Local logs and test output. README images live in screenshots/.
+requirements.old
+*.log
+test-results/
+.coverage
+htmlcov/
+playwright-report/
+
+# Local tooling
+node_modules/
+codex.md
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

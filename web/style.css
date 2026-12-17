@@ -1,0 +1,75 @@
+*{box-sizing:border-box}
+:root{--green:#15574a;--line:#dce3dc;--muted:#586d65;color:#183833;background:#fafbf7;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+body,h1,p{margin:0}
+button,textarea{font:inherit;color:inherit}
+button,summary{cursor:pointer}
+button{border:1px solid var(--line);background:white;border-radius:12px}
+button:hover,button:focus-visible{background:#e7f3eb;border-color:#7cad96}
+button:disabled{opacity:.55;cursor:wait}
+a{color:var(--green);text-underline-offset:4px}
+header,.brand,.layout,main,form,#examples button,.eyebrow{display:flex;align-items:center}
+header{height:76px;padding:0 5%;gap:20px;border-bottom:1px solid var(--line);font-size:14px;background:white}
+header a{margin-left:auto;text-decoration:none}
+header button{padding:9px 15px;font-weight:600}
+.brand{gap:7px;font-size:27px;letter-spacing:-1.5px;font-weight:750;color:var(--green)}
+svg{width:30px}
+.divider{height:22px;border-left:1px solid var(--line)}
+.layout{height:calc(100dvh - 76px);max-width:1320px;margin:auto;align-items:stretch}
+main{flex:1;flex-direction:column;min-width:0}
+#scroll{width:100%;overflow:auto;flex:1;min-height:0;scrollbar-width:thin}
+#welcome,#messages,footer{width:min(660px,88%);margin:auto}
+#welcome{padding:clamp(30px,8vh,94px) 0 18px}
+.eyebrow{gap:9px;color:var(--green);font-size:11px;font-weight:bold;letter-spacing:1.8px}
+i{width:9px;height:9px;background:#2c925e;border-radius:50%;box-shadow:0 0 0 4px #e1f0e5}
+h1{font:normal clamp(40px,4.8vw,64px)/1.04 Georgia,serif;margin:20px 0 14px;letter-spacing:-2.2px}
+em{color:#28765d}
+#welcome p,aside p,small{color:var(--muted)}
+#examples{margin-top:28px}
+#examples button{width:100%;padding:14px 18px;gap:16px;margin:9px 0;text-align:left;font-weight:500}
+#examples span{font:13px monospace;color:#4a7866}
+#examples b{margin-left:auto;font-size:19px;font-weight:normal}
+aside{width:315px;overflow:auto;border-left:1px solid var(--line);background:#f1f5ef;padding:42px 26px}
+summary{font-weight:600}
+aside p{font-size:14px;margin:6px 0 18px}
+#list button{width:100%;text-align:left;display:grid;gap:4px;padding:13px 16px;margin-bottom:11px}
+#list span{font:600 12px monospace;color:#35775e}
+#list strong{font-size:15px}
+small{font-size:12px}
+footer{padding:14px 0 20px;text-align:center;margin:0}
+form{border-radius:19px;border:1px solid #bccdc2;background:white;padding:11px;box-shadow:0 4px 16px #163a2a0a;margin-bottom:7px}
+form:focus-within{border-color:#408570}
+textarea{border:none;outline:none;flex:1;padding:7px 10px;resize:none;min-width:0}
+#send{width:42px;height:42px;color:white;font-size:25px;background:var(--green)}
+#messages{padding:4px 0 18px}
+#welcome{padding-top:clamp(24px,5vh,58px)}
+#examples{margin-top:20px}
+#examples button{padding:11px 18px}
+#activity{border-radius:15px;padding:17px;background:#163e35;color:white;margin-bottom:24px}
+#activity .eyebrow{color:#a8e5c9}
+#steps{font-size:14px;line-height:1.5;margin-top:9px}
+#steps div{font:14px/1.85 monospace}
+aside{padding-top:24px}
+.model{display:flex;align-items:center;gap:10px;color:var(--green);font:12px/1.4 monospace;text-align:left;margin:0 0 10px 6px}
+@media(max-width:800px){#activity{display:none}.model{font-size:11px}}
+.user{background:var(--green);color:white;padding:13px 19px;margin:25px 0 18px auto;width:fit-content;max-width:87%;border-radius:19px 19px 4px;white-space:pre-wrap;overflow-wrap:anywhere}
+article{border-left:3px solid #b3d6bf;padding:2px 16px}
+article strong{display:block;color:var(--green);margin:14px 0 4px}
+article strong:first-child{margin-top:0}
+article details{font-size:14px;margin-top:10px;color:var(--muted)}
+article a{display:block;margin:12px 0 4px}
+.choice{margin:14px 8px 0 0;padding:7px 22px}
+.receipt{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;background:#e4f3e9;color:var(--green);padding:12px 16px;border-radius:12px;font-size:14px;margin:10px 0}
+.receipt span{font:13px monospace}
+@media(max-width:800px){
+  header{height:60px;padding:0 4%;gap:10px;font-size:12px}
+  header button{padding:8px}
+  .brand{font-size:21px;gap:3px}
+  svg{width:23px}
+  .subtitle,.divider{display:none}
+  .layout{height:calc(100dvh - 60px);flex-direction:column-reverse}
+  aside{width:100%;border:0;border-bottom:1px solid var(--line);padding:12px 6%;max-height:45%;font-size:14px}
+  main{min-height:0}
+  #examples button{font-size:14px;padding:12px;gap:10px}
+  #welcome{padding-top:32px}
+  footer{padding-bottom:10px}
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nurche · AI support</title>
+  <link rel="stylesheet" href="/style.css?v=3">
+  <script src="/chat.js?v=3" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 6q15 0 15 15v6Q2 27 2 12zM30 1v7q0 12-11 15V15Q19 4 30 1Z" fill="currentColor"/></svg>nurche</div>
+    <span class="divider"></span><span class="subtitle">AI support</span>
+    <a href="/handbook.pdf" target="_blank">Policy handbook ↗</a>
+    <button id="reset">＋ New chat</button>
+  </header>
+  <div class="layout">
+    <main>
+      <div id="scroll">
+        <section id="welcome">
+          <div class="eyebrow">NURCHE ASSISTANT</div>
+          <h1>What happened<br>with your <em>order?</em></h1>
+          <p>I can check your order, look up a policy or help with several items at once.</p>
+          <div id="examples">
+            <button><span>01</span> I’d like a refund <b>↗</b></button>
+            <button><span>02</span> My personalized mug arrived broken <b>↗</b></button>
+            <button><span>03</span> I have a few issues with my order <b>↗</b></button>
+            <button><span>04</span> What’s the policy for personalized items? <b>↗</b></button>
+          </div>
+        </section>
+        <div id="messages" role="log" aria-live="polite"></div>
+      </div>
+      <footer>
+        <div class="model"><i></i><span id="engine">Checking assistant…</span></div>
+        <form>
+          <textarea maxlength="1000" rows="1" placeholder="Describe your issue…" aria-label="Message"></textarea>
+          <button aria-label="Send message" id="send">↑</button>
+        </form>
+          <small>Demo only · No real payments or shipments</small>
+      </footer>
+    </main>
+    <aside>
+      <section id="activity">
+        <div class="eyebrow">TOOL ACTIVITY</div>
+        <div id="steps" aria-live="polite">Tools used for your next message will appear here.</div>
+      </section>
+      <details open id="orders">
+        <summary>Sample orders</summary>
+        <p>Select an order to insert its ID.</p>
+        <div id="list"></div>
+      </details>
+    </aside>
+  </div>
+</body>
+</html>
