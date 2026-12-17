@@ -1,0 +1,57 @@
+README.md
+  s_fbf0f26b383a2e::t_5810d2021cd278 7
+ARCHITECTURE.md
+  s_fbf0f26b383a2e::t_5810d2021cd278 1-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "autter_version": "2.0.0",
+  "base_commit_sha": "5623291e4bb1dc3c9e2d2e41083a69605f075b33",
+  "branch": "main",
+  "prompts": {
+    "s_fbf0f26b383a2e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2849f-3919-7f32-9305-097cf6119406",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ishan <ishandesale2004@gmail.com>",
+      "messages_url": "cas:da08dda0f1882117f539d30d64a18515b566ef749faa1a5219d512e687ab9657",
+      "total_additions": 25,
+      "total_deletions": 1,
+      "accepted_lines": 25,
+      "overriden_lines": 0
+    }
+  },
+  "sessions": {
+    "s_fbf0f26b383a2e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2849f-3919-7f32-9305-097cf6119406",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ishan <ishandesale2004@gmail.com>",
+      "messages_url": "cas:da08dda0f1882117f539d30d64a18515b566ef749faa1a5219d512e687ab9657",
+      "stats": {
+        "total_additions": 25,
+        "total_deletions": 1,
+        "accepted_lines": 25,
+        "overriden_lines": 0,
+        "files": {
+          "ARCHITECTURE.md": {
+            "total_additions": 24,
+            "total_deletions": 0,
+            "accepted_lines": 24,
+            "overriden_lines": 0
+          },
+          "README.md": {
+            "total_additions": 1,
+            "total_deletions": 1,
+            "accepted_lines": 1,
+            "overriden_lines": 0
+          }
+        }
+      }
+    }
+  }
+}
