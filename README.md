@@ -4,7 +4,7 @@ A local order-support demo. Ask for a refund, report damage, or describe several
 
 Refund and replacement requests are recorded in the SQLite `demo_requests` table. Each chat can start one request per order item. Retrying shows the same reference. New chats are independent demos. A standard return starts refund review. If only a replacement is allowed and the customer requested a refund, the assistant waits for consent.
 
-[See screenshots](#screenshots) · [Run locally](#run-locally) · [Try the demo scenarios](#demonstration)
+[Architecture and key decisions](ARCHITECTURE.md) · [See screenshots](#screenshots) · [Run locally](#run-locally) · [Try the demo scenarios](#demonstration)
 
 ## Run locally
 
